@@ -48,7 +48,7 @@ Evaluated on the last 20% of days, which no model saw during training. This uses
 ## Quick start
 
 ```bash
-git clone <your-repo-url>
+git clone 
 cd phantom-stockout-detector
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
