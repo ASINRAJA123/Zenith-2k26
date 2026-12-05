@@ -139,10 +139,6 @@ phantom-stockout-detector/
 
 Distinguish **phantom** (stock gone) from **misplaced** (stock in the wrong place; sales resume after the check) and **delisted** (silent chain-wide). The delisting signal is already implemented. Misplacement needs feedback from manager checks.
 
-## Team
-
-**FLYERS**, Bannari Amman Institute of Technology. *Add member names here.*
-
 ## Sources
 
 - DeHoratius, N. & Raman, A. (2008). Inventory Record Inaccuracy: An Empirical Analysis. *Management Science* 54(4).
