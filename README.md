@@ -145,6 +145,3 @@ Distinguish **phantom** (stock gone) from **misplaced** (stock in the wrong plac
 - IHL Group, inventory distortion research (2025).
 - Makridakis et al., M5 Forecasting Competition dataset (Walmart), Kaggle.
 
-## License
-
-MIT, see [LICENSE](LICENSE).
