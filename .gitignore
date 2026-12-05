@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# data and outputs are generated or too large for git
+data/raw/*
+data/sample/
+data/m5/
+data/m5_converted/
+outputs/
+outputs_m5/
+!data/raw/.gitkeep
